@@ -1,0 +1,7 @@
+/* Generated from tokens.json by node examples/button/check.mjs --write. */
+:root {
+  --action-background: color(srgb 0.15 0.28 0.65);
+  --action-text: color(srgb 1 1 1);
+  --focus-ring: color(srgb 0.08 0.13 0.24);
+  --action-radius: 8px;
+}

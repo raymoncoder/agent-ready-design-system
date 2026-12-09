@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Button · Agent-Ready Design System</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="button.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Agent-Ready Design System</p>
+    <h1>Сохранение настроек</h1>
+    <p class="intro">Проверьте состояние ожидания, блокировку повторного сохранения и восстановление после ошибки.</p>
+    <section aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Button</h2>
+      <label class="scenario"><input id="simulate-error" type="checkbox"> Имитировать ошибку сохранения</label>
+      <button class="ds-button" id="save" type="button">Сохранить</button>
+      <p id="result" class="result" role="status"></p>
+      <p class="attempts">Запросов запущено: <output id="attempts" aria-live="off">0</output></p>
+    </section>
+  </main>
+</body>
+</html>

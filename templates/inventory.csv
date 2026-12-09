@@ -1,0 +1,2 @@
+id,platform,kind,figma_node,figma_version,package,public_export,package_version,usage_count,usage_source,behavior_difference,disposition,replacement_id,owner,wave,status
+example-button,web,component,,not_checked,,,not_checked,,search imports,unknown,assess,,design-system-team,pilot,draft

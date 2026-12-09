@@ -1,0 +1,2 @@
+token_id,tier,type,mode,canonical_source,figma_collection,figma_variable,code_name,alias_target,conversion,owner,status
+color.action.primary,semantic,color,light,repo,Semantic,color/action/primary,--color-action-primary,primitive.color.blue700,sRGB to CSS,design-system-team,draft

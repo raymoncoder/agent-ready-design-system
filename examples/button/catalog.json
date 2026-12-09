@@ -1,0 +1,17 @@
+{
+  "catalogVersion": 1,
+  "components": [
+    {
+      "id": "button",
+      "name": "Button",
+      "status": "experimental",
+      "platform": "web",
+      "purpose": "Запустить действие в текущем интерфейсе",
+      "figma": { "mapping": "manual", "nodeUrl": null },
+      "code": { "kind": "native-html", "element": "button", "cssClass": "ds-button", "stylePath": "button.css" },
+      "contractPath": "contract.md",
+      "examplePath": "index.html",
+      "semanticTokens": ["semantic.actionBackground", "semantic.actionText", "semantic.focusRing", "semantic.actionRadius"]
+    }
+  ]
+}

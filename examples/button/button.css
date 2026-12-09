@@ -1,0 +1,38 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #f0f3fb;
+  color: #17243a;
+  font: 1rem/1.55 system-ui, sans-serif;
+}
+
+main { width: min(44rem, 100%); margin: clamp(2rem, 10vw, 6rem) auto; padding: 0 1.25rem; }
+.eyebrow { color: #364767; font-weight: 650; }
+h1 { font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.1; letter-spacing: -0.04em; }
+.intro { max-width: 45ch; }
+section { margin-top: 2rem; padding: clamp(1.25rem, 4vw, 2rem); border: 1px solid #c4cede; border-radius: 1rem; background: white; }
+h2 { margin-top: 0; }
+.scenario { display: flex; align-items: baseline; gap: 0.55rem; margin-bottom: 1.2rem; }
+.scenario input { margin: 0; }
+
+.ds-button {
+  min-block-size: 44px;
+  padding: 0.5rem 1.1rem;
+  border: 2px solid transparent;
+  border-radius: var(--action-radius);
+  color: var(--action-text);
+  background: var(--action-background);
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.ds-button:focus-visible, .scenario input:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+.ds-button[aria-disabled="true"] { cursor: wait; }
+.result { min-block-size: 1.55em; margin-block: 1rem 0.4rem; }
+.attempts { margin: 0; color: #364767; font-size: 0.875rem; }
